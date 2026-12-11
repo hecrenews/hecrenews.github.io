@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Local Website Guarantees Your Password Was Leaked (Because It Was Leaked By Them)"
+title:  "Local Website Guarantees Your Password Was Leaked"
 date:   2026-01-11 11:11:11 -0500
 categories: jekyll update
 thumb: "/assets/images/pexels-mikhail-nilov-7534380.jpg"
